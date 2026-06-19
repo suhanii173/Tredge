@@ -1,0 +1,60 @@
+{
+  "name": "Mission",
+  "type": "object",
+  "properties": {
+    "title": {
+      "type": "string"
+    },
+    "description": {
+      "type": "string"
+    },
+    "category": {
+      "type": "string",
+      "enum": [
+        "transport",
+        "food",
+        "energy",
+        "waste",
+        "water",
+        "nature"
+      ]
+    },
+    "xp_reward": {
+      "type": "number",
+      "default": 50
+    },
+    "co2_saved": {
+      "type": "number",
+      "default": 0
+    },
+    "difficulty": {
+      "type": "string",
+      "enum": [
+        "easy",
+        "medium",
+        "hard"
+      ],
+      "default": "easy"
+    },
+    "icon": {
+      "type": "string"
+    },
+    "is_active": {
+      "type": "boolean",
+      "default": true
+    },
+    "frequency": {
+      "type": "string",
+      "enum": [
+        "daily",
+        "weekly",
+        "one-time"
+      ],
+      "default": "daily"
+    }
+  },
+  "required": [
+    "title",
+    "description"
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "name": "FootprintRecord",
+  "type": "object",
+  "properties": {
+    "user_id": {
+      "type": "string"
+    },
+    "date": {
+      "type": "string",
+      "format": "date"
+    },
+    "transport_emissions": {
+      "type": "number",
+      "default": 0
+    },
+    "electricity_emissions": {
+      "type": "number",
+      "default": 0
+    },
+    "food_emissions": {
+      "type": "number",
+      "default": 0
+    },
+    "shopping_emissions": {
+      "type": "number",
+      "default": 0
+    },
+    "waste_emissions": {
+      "type": "number",
+      "default": 0
+    },
+    "water_emissions": {
+      "type": "number",
+      "default": 0
+    },
+    "total_daily": {
+      "type": "number",
+      "default": 0
+    },
+    "total_monthly": {
+      "type": "number",
+      "default": 0
+    },
+    "total_yearly": {
+      "type": "number",
+      "default": 0
+    },
+    "sustainability_score": {
+      "type": "number",
+      "default": 50
+    },
+    "transport_mode": {
+      "type": "string"
+    },
+    "km_driven": {
+      "type": "number"
+    },
+    "kwh_used": {
+      "type": "number"
+    },
+    "diet_type": {
+      "type": "string"
+    },
+    "shopping_frequency": {
+      "type": "string"
+    },
+    "waste_kg": {
+      "type": "number"
+    },
+    "water_liters": {
+      "type": "number"
+    }
+  },
+  "required": [
+    "user_id"
+  ]
+}

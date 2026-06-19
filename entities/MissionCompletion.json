@@ -1,0 +1,49 @@
+{
+  "name": "MissionCompletion",
+  "type": "object",
+  "properties": {
+    "user_id": {
+      "type": "string"
+    },
+    "mission_id": {
+      "type": "string"
+    },
+    "mission_title": {
+      "type": "string"
+    },
+    "completion_date": {
+      "type": "string",
+      "format": "date"
+    },
+    "proof_image_url": {
+      "type": "string"
+    },
+    "ai_verified": {
+      "type": "boolean",
+      "default": false
+    },
+    "ai_confidence": {
+      "type": "number"
+    },
+    "ai_feedback": {
+      "type": "string"
+    },
+    "xp_earned": {
+      "type": "number",
+      "default": 0
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "pending",
+        "verified",
+        "rejected"
+      ],
+      "default": "pending"
+    }
+  },
+  "required": [
+    "user_id",
+    "mission_id"
+  ]
+}
